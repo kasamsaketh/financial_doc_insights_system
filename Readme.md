@@ -1,7 +1,7 @@
-# Intelligent Financial Document Insights System - Project Documentation
+# FinSight AI - Project Documentation
 
 ## Overview
-The **Intelligent Financial Document Insights System** is an AI-powered tool designed to process, analyze, and query financial documents (e.g., annual reports). It combines exploratory data analysis (EDA), Retrieval-Augmented Generation (RAG), and a large language model (LLM) to extract trends and provide natural language answers to user queries. Built with Python, this project demonstrates skills in data science, machine learning, and visualization—tailored to financial applications.
+The **FinSight AI** is an AI-powered tool designed to process, analyze, and query financial documents (e.g., annual reports). It combines exploratory data analysis (EDA), Retrieval-Augmented Generation (RAG), and a large language model (LLM) to extract trends and provide natural language answers to user queries. Built with Python, this project demonstrates skills in data science, machine learning, and visualization—tailored to financial applications.
 
 ## Objectives
 - Extract and preprocess text from financial PDFs.
@@ -44,9 +44,7 @@ The **Intelligent Financial Document Insights System** is an AI-powered tool des
 - Enhance UI with additional visualizations (e.g., word clouds).
 
 
-## Author
-[Rahul Das]  
-(https://www.linkedin.com/in/rahul-das-9533a1195/)
+
 
 # Intelligent Financial Document Insights System
 
